@@ -1,9 +1,9 @@
 # System resource_limit
 
-SELECT * FROM gV$RESOURCE_LIMIT;
-SELECT * from gv$lock;
-SELECT * FROM gv$process;
-SELECT * from gv$session;
+  SELECT * FROM gV$RESOURCE_LIMIT;
+  SELECT * from gv$lock;
+  SELECT * FROM gv$process;
+  SELECT * from gv$session;
 
 # The number of sessions the database was configured to allow
 
