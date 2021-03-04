@@ -1,4 +1,4 @@
-#System resource_limit
+# System resource_limit
 
 SELECT * FROM gV$RESOURCE_LIMIT;
 SELECT * from gv$lock;
