@@ -1,4 +1,5 @@
 #System resource_limit
+
 SELECT * FROM gV$RESOURCE_LIMIT;
 SELECT * from gv$lock;
 SELECT * FROM gv$process;
