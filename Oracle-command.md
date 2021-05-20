@@ -29,3 +29,8 @@ SQL > sqlplus / as sysdba
 connected
 SQL > conn username/password  //which username u gave before unlock
 ````
+
+##Sqlplus level command##
+````
+ select COLUMN_NAME from ALL_TAB_COLUMNS where TABLE_NAME='SERVICE_USER';
+````
