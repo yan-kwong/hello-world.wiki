@@ -1,4 +1,4 @@
-##Printf##
+### Printf
 
 簡單來說就是 printf 可以使用更多種格式 (ANSI C format) 輸出到標準輸出.可以使用的格式如下.
 %c char single character
@@ -26,3 +26,7 @@
 \r – carriage return, ascii 13
 \ddd – 1, 2 or 3 octal digits for ascii ddd
 \xhh – 1 or 2 hex digits for ascii hh
+
+
+
+# Perl
