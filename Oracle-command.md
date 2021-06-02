@@ -30,8 +30,19 @@ connected
 SQL > conn username/password  //which username u gave before unlock
 ````
 
-##Sqlplus level command
+## Sqlplus level command
 ````
  select COLUMN_NAME from ALL_TAB_COLUMNS where TABLE_NAME='SERVICE_USER';  #show table column
  SELECT owner, table_name FROM all_tables;  #show tables
+````
+
+## DB size check
+````
+select
+"Reserved_Space(MB)", "Reserved_Space(MB)" - "Free_Space(MB)" "Used_Space(MB)","Free_Space(MB)"
+from(
+select
+(select sum(bytes/(1014*1024)) from dba_data_files) "Reserved_Space(MB)",
+(select sum(bytes/(1024*1024)) from dba_free_space) "Free_Space(MB)"
+from dual);
 ````
